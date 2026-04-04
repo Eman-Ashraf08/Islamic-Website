@@ -13,7 +13,6 @@ const HijriCalendarPage = lazy(() => import('./pages/HijriCalendarPage'));
 const HomePage = lazy(() => import('./pages/HomePage'));
 const QuranPage = lazy(() => import('./pages/QuranPage'));
 const HijriCalendarByDatePage = lazy(() => import('./pages/HijriCalendarByDatePage'));
-const AboutPage = lazy(() => import('./pages/AboutPage'));
 
 const theme = createTheme({
   palette: {
@@ -48,7 +47,6 @@ function App() {
               <Route path="/hijri-calendar" element={<HijriCalendarPage />} />
               <Route path="/hijri-calendar/:date" element={<HijriCalendarByDatePage />} />
               <Route path="/adhkar" element={<AdhkarPage />} />
-              <Route path="/about" element={<AboutPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
